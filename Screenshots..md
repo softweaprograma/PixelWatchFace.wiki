@@ -1,0 +1,4 @@
+Screenshots showing updates to move weather to 3rd line.
+![Screenshot 1](https://drive.google.com/file/d/1aBO0l_zDM3DaAHG6xAi7K4VMVQJDUpCD/view?usp=sharing)
+
+
